@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+</head>
+<body>
+  <main class="panel">
+    <p class="eyebrow">Practical 02</p><h1>Student Registration</h1>
+    <form id="registration" action="#registration" method="get">
+      <fieldset>
+        <legend>Personal information</legend>
+        <p><label>Full name <input autocomplete="name" required></label></p>
+        <p><label>Email <input type="email" autocomplete="email" required></label></p>
+        <p><label>Phone number <input type="tel" autocomplete="tel" pattern="[0-9]{10}" title="Enter 10 digits" required></label></p>
+        <p><label>Date of birth <input type="date" required></label></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <p><label><input type="radio" name="gender" value="Female" required> Female</label></p>
+        <p><label><input type="radio" name="gender" value="Male"> Male</label></p>
+        <p><label><input type="radio" name="gender" value="Other"> Other</label></p>
+        <p><label><input type="radio" name="gender" value="Undisclosed"> Prefer not to say</label></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Academic information</legend>
+        <p><label>Course
+          <select required>
+            <option value="">Select a course</option>
+            <option>Computer Science and Engineering</option>
+            <option>Information Technology</option>
+            <option>Other</option>
+          </select>
+        </label></p>
+      </fieldset>
+
+      <p><button type="submit">Register</button></p>
+      <p>The browser checks required fields. Submitting reloads this demo page.</p>
+    </form>
+    <hr>
+    <section>
+      <h2>Sample students</h2>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Student Name</th><th scope="col">Roll Number</th><th scope="col">Course</th></tr></thead><tbody><tr><td>Asha Patel</td><td>101</td><td>Computer Science and Engineering</td></tr><tr><td>Ravi Mehta</td><td>102</td><td>Information Technology</td></tr><tr><td>Neha Rao</td><td>103</td><td>Computer Science and Engineering</td></tr></tbody></table></div></section>
+  </main>
+</body>
+</html>

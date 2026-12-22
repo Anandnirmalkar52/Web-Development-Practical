@@ -1,0 +1,17 @@
+/* Page foundation */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: #192c40; background: #f2f6fa; }
+a { color: #145b9c; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid #e6a83b; outline-offset: 2px; }
+.calculator { max-width: 540px; margin: 48px auto; padding: 28px; background: white; border-radius: 18px; box-shadow: 0 8px 30px #193b5818; }
+.eyebrow { color: #326e89; font-weight: 600; }
+label { display: grid; gap: 5px; margin: 14px 0; }
+input { padding: 10px; border: 1px solid #a9bdcd; border-radius: 6px; width: 100%; }
+.operations { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+button { padding: 10px; border: 0; border-radius: 8px; background: #175f79; color: white; }
+button:hover { background: #12495c; }
+.clear { margin-top: 12px; background: #526b7a; }
+#result { padding: 12px; background: #e0eef5; border-radius: 8px; overflow-wrap: anywhere; }
+@media (max-width: 580px) { .calculator { margin: 12px; padding: 16px; } }

@@ -1,0 +1,42 @@
+/* Portfolio layout and responsive navigation */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; color: #192c40; background: #f2f6fa; font: 1rem/1.6 system-ui, sans-serif; }
+a { color: #145b9c; }
+.wrap { width: min(1100px, 92%); margin: auto; }
+.header { position: sticky; top: 0; background: #153653; z-index: 1; }
+.bar, nav { display: flex; align-items: center; gap: 14px; }
+.bar { justify-content: space-between; min-height: 64px; }
+.header a, footer a { color: white; text-decoration: none; }
+.header a:hover, footer a:hover { text-decoration: underline; }
+.brand { font-weight: 700; }
+button, input, textarea { font: inherit; }
+button, .action { border: 0; border-radius: 8px; padding: 10px 16px; background: #175f79; color: white; cursor: pointer; }
+.action { display: inline-block; text-decoration: none; }
+button:hover, .action:hover { background: #12495c; }
+#menu { display: none; }
+section { padding: 36px 0; }
+.hero { display: grid; grid-template-columns: 1fr minmax(180px, 320px); gap: 30px; align-items: center; padding: 60px 0; }
+.hero img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 24px; box-shadow: 0 10px 30px #193b5830; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: clamp(2rem, 5vw, 3.8rem); margin: 8px 0; }
+.eyebrow { color: #326e89; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.card { padding: 20px; border: 1px solid #c9dbe4; border-radius: 14px; background: white; box-shadow: 0 5px 16px #193b5812; transition: transform .2s; }
+.card:hover { transform: translateY(-3px); }
+form { max-width: 560px; }
+form label { display: grid; gap: 4px; margin: 12px 0; }
+input, textarea { padding: 10px; border: 1px solid #a9bdcd; border-radius: 6px; width: 100%; }
+:focus-visible { outline: 3px solid #e6a83b; outline-offset: 2px; }
+footer { background: #153653; color: white; padding: 24px; text-align: center; }
+@media (max-width: 800px) {
+  #menu { display: block; }
+  nav { display: none; position: absolute; top: 64px; left: 0; right: 0; padding: 16px 4%; background: #153653; flex-direction: column; align-items: stretch; }
+  nav.open { display: flex; }
+  .hero { grid-template-columns: 1fr; padding: 32px 0; }
+  .hero img { max-width: 260px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card { transition: none; }
+}

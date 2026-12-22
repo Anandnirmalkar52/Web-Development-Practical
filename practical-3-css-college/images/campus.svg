@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Illustrated campus building">
+  <rect width="600" height="340" fill="#d9edf5"/>
+  <circle cx="505" cy="55" r="28" fill="#f5c66c"/>
+  <path d="M0 270 Q150 240 300 270 T600 270 V340 H0Z" fill="#91ba9b"/>
+  <path d="M98 145 L300 65 L502 145Z" fill="#23546e"/>
+  <rect x="112" y="145" width="376" height="122" fill="#f6e8cc"/>
+  <g fill="#43809a"><rect x="137" y="166" width="42" height="42"/><rect x="204" y="166" width="42" height="42"/><rect x="354" y="166" width="42" height="42"/><rect x="421" y="166" width="42" height="42"/></g>
+  <rect x="271" y="185" width="58" height="82" fill="#32647a"/>
+  <path d="M254 267 H346 L387 340 H213Z" fill="#e1d1b5"/>
+  <g fill="#427b5d"><circle cx="64" cy="219" r="35"/><circle cx="541" cy="219" r="35"/></g>
+  <g fill="#735940"><rect x="59" y="237" width="10" height="35"/><rect x="536" y="237" width="10" height="35"/></g>
+</svg>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Kumar Nirmalkar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home">Anand Nirmalkar</a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div><p class="eyebrow">Student portfolio</p><h1>Anand Kumar Nirmalkar</h1>
+        <p>First-year B.Tech student in Computer Science and Engineering at Rungta International Skills University.</p>
+        <a class="action" href="#projects">View projects</a>
+        <button id="hello" type="button">Say hello</button><p id="greeting" role="status"></p>
+      </div>
+      <img src="images/profile.webp" alt="Portrait of Anand Kumar Nirmalkar">
+    </section>
+    <section id="about"><p class="eyebrow">01 / About</p><h2>About me</h2>
+      <p>I am learning Python and web development. I enjoy reading books and manga and listening to music.</p></section>
+    <section id="education"><p class="eyebrow">02 / Education</p><h2>Education</h2>
+      <article class="card"><h3>B.Tech in Computer Science and Engineering</h3><p>Rungta International Skills University</p><p>First year · First semester</p></article></section>
+    <section id="skills"><p class="eyebrow">03 / Skills</p><h2>Skills</h2>
+      <div class="grid"><article class="card"><h3>Python</h3></article><article class="card"><h3>Web development</h3></article></div></section>
+    <section id="projects"><p class="eyebrow">04 / Projects</p><h2>Projects</h2>
+      <div class="grid">
+        <article class="card"><h3>Student Attendance</h3><p>Project details to be added.</p></article>
+        <article class="card"><h3>BargainBot</h3><p>Project details to be added.</p></article>
+        <article class="card"><h3>AttendLocker</h3><p>Project details to be added.</p></article>
+      </div></section>
+    <section id="contact"><p class="eyebrow">05 / Contact</p><h2>Contact</h2>
+      <p>Email <a href="mailto:anandnirmalkar2602@gmail.com">anandnirmalkar2602@gmail.com</a></p>
+      <p>The form is a local demonstration. It does not send messages.</p>
+      <form id="contact-form">
+        <label>Your name <input name="name" autocomplete="name" required></label>
+        <label>Your email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button type="submit">Preview submission</button><p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>Anand Kumar Nirmalkar</p><a href="https://github.com/Anandnirmalkar52">GitHub</a> · <a href="https://www.linkedin.com/in/anand-kumar-nirmalkar-141a1a428">LinkedIn</a></footer>
+</body>
+</html>
